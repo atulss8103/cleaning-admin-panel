@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: cleaningApp
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/cleaning_app
+    username: root
+    password: Atul8103@547627
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+server:
+  port: 8080

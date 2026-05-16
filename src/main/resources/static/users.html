@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Users Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>CleanAdmin</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Dashboard</a>
+                </li>
+
+                <li class="active">
+                    <a href="users.html">Users</a>
+                </li>
+
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <h1>Users Management</h1>
+                <p>Manage all users</p>
+            </div>
+
+            <div class="top-right">
+
+                <button id="themeToggle">🌙</button>
+
+                <div class="profile">
+
+                    <img src="https://via.placeholder.com/45"
+                         alt="profile">
+
+                    <div>
+                        <h4>Atul Singh</h4>
+                        <p>Administrator</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ADD USER -->
+        <section class="table-section">
+
+            <div class="section-header">
+                <h2>Add User</h2>
+            </div>
+
+            <div class="form-container">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter Name">
+
+                <input type="email"
+                       id="email"
+                       placeholder="Enter Email">
+
+                <input type="text"
+                       id="phone"
+                       placeholder="Enter Phone">
+
+                <input type="text"
+                       id="role"
+                       placeholder="Enter Role">
+
+                <button type="button" onclick="addUser()">
+                    Add User
+                </button>
+            </div>
+        </section>
+
+        <!-- USERS TABLE -->
+        <section class="table-section">
+
+            <div class="section-header">
+                <h2>All Users</h2>
+            </div>
+
+            <table>
+
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Role</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+
+                <tbody id="userTableBody">
+
+                </tbody>
+
+            </table>
+        </section>
+
+    </main>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

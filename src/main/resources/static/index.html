@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>Cleaning App Admin Panel</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>CleanAdmin</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li class="active">
+                    <a href="index.html">Dashboard</a>
+                </li>
+
+                <li >
+                    <a href="users.html">Users</a>
+                </li>
+
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>
+                    Manage your cleaning service startup
+                </p>
+            </div>
+
+            <div class="top-right">
+
+                <button id="themeToggle">
+                    🌙
+                </button>
+
+                <div class="profile">
+
+                    <img src="https://via.placeholder.com/45"
+                         alt="profile" />
+
+                    <div>
+                        <h4>Atul Singh</h4>
+                        <p>Administrator</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD CARDS -->
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <p id="totalUsers">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Services</h3>
+                <p id="totalServices">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <p>87</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p>₹45,000</p>
+            </div>
+
+        </section>
+
+        <!-- RECENT USERS -->
+        <section class="table-section">
+
+            <div class="section-header">
+                <h2>Recent Users</h2>
+            </div>
+
+            <table>
+
+                <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Role</th>
+                </tr>
+
+                </thead>
+
+                <tbody id="userTableBody">
+
+                </tbody>
+
+            </table>
+        </section>
+
+    </main>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
